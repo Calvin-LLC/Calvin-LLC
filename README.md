@@ -1,7 +1,5 @@
   <h1 align="center">👋</h1>
-  <p align="center">Current job: Data and Automation Student Associate at Wilson Sporting Goods<br/>Programming langs: C++, Python, C, HTML/CSS, PHP,
-Javascript, Java, Kotlin, Lua, Matlab, CAPL, SQL, Go, TypeScript, SQLite, Bash, and R.<br/>Hobbies: Reverse Engineering, Automation, Artificial Intelligence,
-Robotics, and Gaming</p>
+  <p align="center">Current job: Data and Automation Associate at Wilson Sporting Goods<br/>Programming langs:C/C++, PHP, Python, SQL, JavaScript, Go, Java, Kotlin, Bash, HTML/CS.<br/>Hobbies: Artificial Intelligence, Automation, Reverse Engineering, OS, Optimizing, and Gaming</p>
 
   <div align="center">
     <a href="https://calvinllc.net">
